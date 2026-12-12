@@ -1,0 +1,32 @@
+
+# Maven build output
+target/
+
+# Application logs
+logs/
+*.log
+
+# Eclipse IDE files
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+
+# Private Oracle database credentials
+src/main/resources/database.properties
+database.properties
